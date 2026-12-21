@@ -1,0 +1,14 @@
+[
+  {"id":"1","name":"Espresso","origin":"Italy","notes":"Bold, Rich","votes":12},
+  {"id":"2","name":"Cappuccino","origin":"Italy","notes":"Creamy, Foamy","votes":18},
+  {"id":"3","name":"Latte","origin":"Italy","notes":"Smooth, Milky","votes":22},
+  {"id":"4","name":"Mocha","origin":"Yemen","notes":"Chocolate, Sweet","votes":15},
+  {"id":"5","name":"Americano","origin":"USA","notes":"Strong, Black","votes":9},
+  {"id":"6","name":"Macchiato","origin":"Italy","notes":"Espresso + Foam","votes":11},
+  {"id":"7","name":"Flat White","origin":"Australia","notes":"Velvety","votes":14},
+  {"id":"8","name":"Cold Brew","origin":"USA","notes":"Smooth, Cold","votes":20},
+  {"id":"9","name":"Turkish Coffee","origin":"Turkey","notes":"Thick, Spiced","votes":16},
+  {"id":"10","name":"French Press","origin":"France","notes":"Full-bodied","votes":8},
+  {"id":"11","name":"Affogato","origin":"Italy","notes":"Coffee + Ice Cream","votes":19},
+  {"id":"12","name":"Irish Coffee","origin":"Ireland","notes":"Whiskey, Cream","votes":7}
+]
