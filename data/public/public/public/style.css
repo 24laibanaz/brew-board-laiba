@@ -1,0 +1,8 @@
+body{font-family:Arial;background:#fff8f0;margin:0;padding:20px}
+header{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:15px}
+.card{background:#fff;border:2px solid #d4a373;border-radius:12px;padding:15px;text-align:center}
+button{background:#6f4e37;color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer}
+button:disabled{background:#ccc}
+.votes{font-weight:bold}
+ol li{background:#ffe8cc;padding:8px;margin:5px;border-radius:8px}
