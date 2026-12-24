@@ -7,7 +7,7 @@ const crypto = require('crypto');
 const app = express();
 app.use(express.json());
 app.use(cookieParser());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(__dirname));
 
 const SEED = [
   { id: "1", name: "Espresso", origin: "Italy", notes: "Bold, Rich", votes: 12 },
@@ -92,7 +92,8 @@ async function doVote(req, res, coffeeId) {
 app.post('/api/coffees/:id/vote', (req, res) => doVote(req, res, req.params.id));
 app.post('/api/vote', (req, res) => doVote(req, res, req.body.coffeeId || req.body.id));
 
-app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
+app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log('Brew Board running on ' + PORT));
+if (require.main === module) app.listen(PORT, () => console.log('Brew Board running on ' + PORT));
+module.exports = app;
